@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "MacroChef",
+    "slug": "macrochef",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "ios": {
+      "supportsTabletMode": true,
+      "bundleIdentifier": "com.macrochef.app",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.macrochef.app"
+    },
+    "scheme": "macrochef",
+    "userInterfaceStyle": "dark",
+    "plugins": [],
+    "extra": {
+      "eas": {
+        "projectId": "a5469680-3011-4da0-abad-9c51cfc1a350"
+      }
+    }
+  }
+}
